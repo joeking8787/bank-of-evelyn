@@ -1,0 +1,6 @@
+{
+  "name": "Kawaii Piggy Bank",
+  "description": "A cute storybook piggy bank savings tracker for AUD, SGD, and JPY with animated coins, goals, and a customizable chibi avatar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
